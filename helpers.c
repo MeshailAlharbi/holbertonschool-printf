@@ -38,6 +38,9 @@ int print_spec(char spec, va_list *args)
 		return (print_str(va_arg(*args, char *)));
 	if (spec == '%')
 		return (_putchar('%'));
+	if (spec == 'd' || spec == 'i')
+		return (print_int(va_arg(*args, int)));
+
 
 	_putchar('%');
 	_putchar(spec);
